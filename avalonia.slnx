@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="avalonia.csproj" />
+  <Project Path="ShellCore/ShellCore.fsproj" />
+</Solution>

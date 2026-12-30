@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="XdgIcons.fs" />
+    <Compile Include="DesktopApps.fs" />
+    <Compile Include="WifidClient.fs" />
+    <Compile Include="SystemServices.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="NWayland.Server" Version="0.12.5" />
+    <PackageReference Include="Svg.Controls.Skia.Avalonia" Version="12.2.0.2" />
+  </ItemGroup>
+
+</Project>
